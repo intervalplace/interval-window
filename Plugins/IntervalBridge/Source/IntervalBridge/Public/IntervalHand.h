@@ -252,7 +252,7 @@ public:
 	// BlueprintCallable deeds sat behind a text file nobody but the automation
 	// harness ever wrote to.
 	//
-	// The model is RuneScape's, and it was asked for by name: left click does
+	// The model was asked for: left click does
 	// the default thing, right click lists everything when there is more than
 	// one. It suits a world where a citizen is as likely to want to trade with
 	// somebody as to hit them, and where the difference cannot be guessed from

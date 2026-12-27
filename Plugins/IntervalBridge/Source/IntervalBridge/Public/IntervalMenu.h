@@ -7,7 +7,7 @@
 // file -- which is an automation harness, not a way to play. Nothing on screen
 // had a button on it except the door.
 //
-// The arrangement is RuneScape's, and it was asked for by name: a LEFT click
+// The arrangement was asked for: a LEFT click
 // does the default thing to whatever is under the cursor, a RIGHT click lists
 // everything that thing affords. It suits this world particularly well, because
 // the obvious thing to do to another citizen is trade rather than violence and

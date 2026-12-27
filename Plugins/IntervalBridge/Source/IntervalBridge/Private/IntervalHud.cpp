@@ -106,8 +106,7 @@ namespace
 	//
 	// The panels were a warm stained board with a brass band, and the whole
 	// interface read as one particular twenty-year-old game -- which was
-	// noticed: "I have a feeling that it's looking a little too much like
-	// RuneScape."
+	// noticed, and it was not wanted.
 	//
 	// The LAYOUT is not the problem and is not changed: chat across the
 	// bottom, the pack in a column at the right, a menu on the right click.
@@ -1610,8 +1609,8 @@ TSharedRef<SWidget> UIntervalHudWidget::RebuildWidget()
 		// ---- CHAT, ACROSS THE WHOLE BOTTOM, ALWAYS ----
 		//
 		// It was a 420-wide box in the corner and that was too small for what
-		// it is for. The settling argument was RuneScape as it was in 2005,
-		// looked up on purpose to decide this: the chat log there ran the full
+		// it is for. The settling argument was an older game, looked
+		// up on purpose to decide this: the chat log there ran the full
 		// width of the screen with the inventory as a narrow column beside it.
 		// "The chat actually took a lot of space even though it didn't really
 		// feel like it. Yet I guess it did because the chat became a big part

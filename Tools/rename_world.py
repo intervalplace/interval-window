@@ -30,7 +30,7 @@ so this is free today and never again.
   the craft is and an `alchemist` is who does it. It is the SPELL that was
   named after the trade rather than after itself.
 
-  SPECIAL BECOMES GAMBIT. "Special attack" is RuneScape's name and reads as
+  SPECIAL BECOMES GAMBIT. "Special attack" is another game's name and reads as
   borrowed the moment anybody sees it. A gambit is a move you spend something
   to make, which is what this actually is: it costs a bar that took the whole
   fight to fill, it can be interrupted, and it may not come off.

@@ -693,7 +693,7 @@ TArray<FIntervalOption> AIntervalHand::OptionsFor(const FIntervalTarget& Target)
 		// §7ds: AND ANYTHING WITH WRITING ON IT CAN BE READ.
 		//
 		// First, so that it is the DEFAULT on a signpost: `Add` marks the first
-		// row default and the interaction model is RuneScape's, where a left
+		// row default and the interaction model is one where a left
 		// click does the thing you obviously meant. On a post by the road that
 		// is reading it. On a tollgate, which also takes a toll, reading is
 		// still what you do first -- you want to know the price before you pay
@@ -3821,7 +3821,7 @@ void AIntervalHand::Tick(float DeltaSeconds)
 
 	// ---- THE TWO BUTTONS ----
 	//
-	// RuneScape's arrangement, and it was asked for by name: LEFT does the
+	// An old arrangement, and it was asked for: LEFT does the
 	// default thing to whatever is under the cursor, RIGHT lists everything
 	// that thing affords. It suits a world where the obvious thing to do to a
 	// citizen is trade rather than violence, and where no single click could
